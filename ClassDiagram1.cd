@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="_npcScript" Collapsed="true">
+    <Position X="8.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAIIQACAAAAAAAAAAAEAAAEAASAAAQAACAAAgAAE=</HashCode>
+      <FileName>Assets\_scripts\_alive\_npcScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_playerScript" Collapsed="true">
+    <Position X="4.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQICIAAECAAABAAAAASAAAAAACAEAIAQRQCAIAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_alive\_playerScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_MobilyaAsset" Collapsed="true">
+    <Position X="3" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQAAAAAAAAAAAAIAEAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_asset\mobilyaAsset\_MobilyaAsset.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="mobilyaTemel" Collapsed="true">
+    <Position X="0.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_asset\mobilyaAsset\mobilyaTemel.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="yatak" Collapsed="true">
+    <Position X="0.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_asset\mobilyaAsset\yatak.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="OdaAsset" Collapsed="true">
+    <Position X="3" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAQBAAAAAAAAAAIAAAAABAAAAAAAAAAAAAAAAgA=</HashCode>
+      <FileName>Assets\_scripts\_asset\odaAsset.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OdaBolum" Collapsed="true">
+    <Position X="6.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAQAAgA=</HashCode>
+      <FileName>Assets\_scripts\_asset\odaAsset.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OdaHucre" Collapsed="true">
+    <Position X="10" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAQAAgAAAAAABAAQAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_asset\odaAsset.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="odaBolumTypeClass" Collapsed="true">
+    <Position X="8.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAABAAAAAAABAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_asset\odaAsset.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="odaAssetEdit" Collapsed="true">
+    <Position X="4.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAhAAAAAADIABAEGAACAAAQAQQAAAAAAAAgEAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_asset\odaAssetEdit.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="OtelAsset" Collapsed="true">
+    <Position X="3" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAEAAAAAAAQAAABAAAgAAABAAAAAAAAAAAAEQAAAA=</HashCode>
+      <FileName>Assets\_scripts\_asset\otelAsset.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_FileManager" Collapsed="true">
+    <Position X="4.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_FileManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_gameMasterScript" Collapsed="true">
+    <Position X="6.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAACAAAAAAAAACAEAAgAAAAAAAgAAAAAAAAAE=</HashCode>
+      <FileName>Assets\_scripts\_managers\_gameMasterScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_levelMasterScript" Collapsed="true">
+    <Position X="8.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAEAAAEAAAAAAAAAAAAAQAEA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_levelMasterScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_lobiOnuDenemeScript" Collapsed="true">
+    <Position X="10" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_lobiOnuDenemeScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_npcMasterScript" Collapsed="true">
+    <Position X="6.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBQAAIIAACAAoAIAAACAAMAEAAIAAAAAAAAAABAADAE=</HashCode>
+      <FileName>Assets\_scripts\_managers\_npcMasterScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_roomManager" Collapsed="true">
+    <Position X="8.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CEAIAQAIAAAAAAAAAAAIQAIAAACAgiAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_roomManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_roomData" Collapsed="true">
+    <Position X="6.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAAEAAAAAAABAAACAAAAABAAABACAAAAgA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_roomManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_odaHasar" Collapsed="true">
+    <Position X="10" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_roomManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_roomManagerAlperDeneme" Collapsed="true">
+    <Position X="10" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_roomManagerAlperDeneme.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_chatBubbleScript" Collapsed="true">
+    <Position X="3" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAACAAgAAAAAAAAAAAAQAAQAAAAAAAAAAAAEA=</HashCode>
+      <FileName>Assets\_scripts\_chatBubbleScript.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_npcInteractKodeMonkey" Collapsed="true">
+    <Position X="4.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_npcInteractKodeMonkey.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="_playerInteractKodeMonkey" Collapsed="true">
+    <Position X="3" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_playerInteractKodeMonkey.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="IEtkilesim" Collapsed="true">
+    <Position X="3" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\interface\IEtkilesim.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="odaBolumType" Collapsed="true">
+    <Position X="6.5" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_asset\odaAsset.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="_roomDurumEnum" Collapsed="true">
+    <Position X="4.75" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAACABAAAAAAAAAAgAAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_roomManager.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="_rastgeleKonumAmaci" Collapsed="true">
+    <Position X="3" Y="7" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAABAAAAAEAAAAAAAQAAAAAAAAAAAwAAAAAA=</HashCode>
+      <FileName>Assets\_scripts\_managers\_roomManager.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="8.83" />
+</ClassDiagram>
